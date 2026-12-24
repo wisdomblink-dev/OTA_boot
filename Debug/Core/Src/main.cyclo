@@ -1,0 +1,7 @@
+../Drivers/CMSIS/Include/core_cm4.h:1933:34:__NVIC_SystemReset	1
+../Core/Inc/boot_request.h:16:20:BootRequest_Init	8
+../Core/Inc/boot_request.h:63:20:BootRequest_Set	2
+../Core/Src/main.c:71:5:main	4
+../Core/Src/main.c:160:6:SystemClock_Config	3
+../Core/Src/main.c:203:6:HAL_TIM_PeriodElapsedCallback	2
+../Core/Src/main.c:219:6:Error_Handler	1
